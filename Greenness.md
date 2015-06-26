@@ -1,0 +1,1 @@
+Information about determining and interpreting the 'greenness' of PhenoCam images. More information to come. 

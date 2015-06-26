@@ -67,7 +67,35 @@ irFiles = getsiteimglist(baseDirectory, sitename, startDT = startTime, endDT = e
 ``` 
 
 ### Batch image processing
-Coming soon!
+Below is an example of how one might batch process a series of images to obtain a common measure of greenness: the green chromatic coordinate. 
+
+```python
+from phenocam_toolkit import fn2datetime
+import greenness  # From the PhenoAnalysis/Python/ directory
+
+# Define a couple of lists to keep track of the results we obtain
+gcc = []  # A list for green chromatic coordinate values
+dates = []  # A list for the dates of the images we calculate gcc for
+
+# Process each of the files found above.
+for file in files:
+  # Determine the current image's date
+  date = fn2datetime(sitename, file)
+
+  # Add the date to the dates list
+  dates.append(date)
+
+  # Open the current image
+  img = misc.imread(file)
+
+  # Calculate the mean GCC over the entire image, minus the header.
+  meanGcc = greenness.mean_gcc(img[85:-1,:,:])
+
+  # Add the calculated gcc value to the gcc list
+  gcc.append(meanGcc)
+```
+
+For more information on how to calculate and interpret greenness, see the Greenness wiki page (coming soon).
 
 # Working with Images in MATLAB
 Coming soon. 

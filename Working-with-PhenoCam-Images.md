@@ -6,7 +6,7 @@ The misc submodule of the [scipy](http://www.scipy.org/) module contains useful 
 from scipy import misc
 ```
 
-The ```imread``` function will read most common image formats into memory as a numpy matrix. 
+The ```imread``` function will read most common image formats into memory as a [numpy](http://www.numpy.org/) matrix. 
 
 ```python
 # Read an image
@@ -31,7 +31,43 @@ header = img[0:85,:,:]
 Coming soon
 
 ## Batch processing PhenoCam images
-Coming soon
+The python [PhenoCam toolkit](https://github.com/tmilliman/phenocam_toolkit/blob/master/python/phenocam_toolkit.py) contains convenient functions for batch processing PhenoCam images. 
+
+### Finding images
+Given a directory containing a subdirectory of a PhenoCam site's name, which itself contains images, the getsiteimglist() function will return a list of paths to PhenoCam images contained within the directory. 
+
+```python
+from phenocam_toolkit import getsiteimglist
+
+# Define directory containing site archives
+baseDirectory = '/path/to/directory/containing/phenocam/site/archives/'
+
+# We are interested in the harvard forest site:
+sitename = 'harvard'
+
+# Get a list of filepaths for all RGB images contained in the harvard subdirectory:
+files = getsiteimglist(baseDirectory, sitename)
+```
+
+One can also use getsiteimglist() to get images that fall within a certain date range.  
+
+```python
+# Now lets get all IR images that fall between 2010 and 2012.
+import datetime
+
+# Define a start time.
+startTime = datetime.datetime(2010, 1, 1, 0, 0, 0)  # year, month, day, hour, minute, second
+
+# And an end time
+endTime = datetime.datetime(2012, 12, 31, 12, 0, 0)
+
+# Get the file paths
+
+irFiles = getsiteimglist(baseDirectory, sitename, startDT = startTime, endDT = endTime, getIR = True)
+``` 
+
+### Batch image processing
+Coming soon!
 
 # Working with Images in MATLAB
 Coming soon. 

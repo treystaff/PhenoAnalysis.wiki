@@ -7,7 +7,21 @@ From the data webpage, images from any PhenoCam site can be bulk-downloaded acco
 * Start Date: The beginning date from which to obtain images. Dates are in YYYY-MM-DD format (e.g., data since June 1st 2011 would be represented as 2011-06-01). 
 * End Date: The end date from which to obtain images. As with start date, format should be YYYY-MM-DD. 
 * Start Time of Day: Time of day to start getting images from. Times are in a 24 hour HH:MM format (e.g., obtaining data starting at 8 AM would be represented as 8:00)
-* End Time of Day: Cutoff time for obtaining images. As with Start Time of Day, times are in 24 hour HH:MM format. An end time of 10 PM would be represented as 14:00.
+* End Time of Day: Cutoff time for obtaining images. As with Start Time of Day, times are in 24 hour HH:MM format. An end time of 2 PM would be represented as 14:00.
 * IR Images: Check this option if you wish to download IR imagery, if available. Checking this option will ONLY download IR images. If you wish to obtain both IR and RGB images, submit two requests (one with and without the IR flag checked)
 
+## Example:
+If one desired to obtain all RGB images from the harvard PhenoCam site between 11 AM and 2:30 PM for the 2011 year, the parameters explained above would be filled out as follows:
+
+* Site: harvard
+* Start Date: 2011-01-01
+* End Date: 2011-12-31
+* Start Time of Day: 11:00
+* End Time of Day: 14:30
+* IR Images: []
+
+Clicking 'Submit' will redirect the user to a Data Request page providing an overview of the specified parameters. A zipped data archive will begin to download, which can be extracted to a folder of the user's choice once complete. 
+
 More details soon...
+
+

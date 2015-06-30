@@ -22,6 +22,23 @@ If one desired to obtain all RGB images from the harvard PhenoCam site between 1
 
 Clicking 'Submit' will redirect the user to a Data Request page providing an overview of the specified parameters. A zipped data archive will begin to download, which can be extracted to a folder of the user's choice once complete. 
 
+The archive will be extracted to a folder phenocamdata/ with the following directory structure: 
+
+    └───harvard  
+        └───2014   
+            ├───01   
+            ├───02   
+            ├───03
+            ├───04
+            ├───05
+            ├───06
+            ├───07
+            ├───08
+            ├───09
+            ├───10
+            ├───11
+            └───12
+
+ In other words, at the topmost level is a folder named after the site, followed by a folder for each year, within which is a folder for each month of downloaded data. Each month folder contains the PhenoCam images downloaded for that month. 
+
 More details soon...
-
-

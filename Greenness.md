@@ -36,7 +36,7 @@ from greenness import mean_gcc  # greenness.py from PhenoAnalysis/Python/greenne
 # Calculate mean GCC
 img_gcc = mean_gcc(img)
 ```
-## Per90
+# Per90
 About Per90 and its calculation. Coming soon. 
 
 # Excess Greenness

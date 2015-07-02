@@ -25,6 +25,25 @@ Pre-compiled versions of the PhenoCam Image Processor are available for Windows 
 Once Extracted, run the included executable (`phenocamW[32/64]_pkg.exe` in windows or `run_PhenoCamGUI_maci64.sh` for Mac) and follow the self-guided directions. Note that you will need to install the MATLAB runtime libraries as part of the installation process. 
 
 ## Use
+The following sub-sections explain the use of the PhenoCam image processor GUI, in roughly the order of use. 
+
+### Selecting imagery
+Clicking on the `Set Dir` button will open a directory selection window. Select a directory containing a **SINGLE** year's worth of image data. The GUI is designed for working with one year of data at a time, and will throw an error if an incompatible directory structure is encountered. 
+
+### Changing the displayed image
+On the right-hand side of the application, under the 'Input' frame and below the `Set ROI` and `Clear ROI` buttons, is a list of images found after setting the input directory. Clicking on an image's name will change the displayed image to that image.
+
+### ROI Creation
+Up to three ROIs can be drawn in the image for analysis. To set the number of ROIs, use the dropdown next to the `Set Dir` button.
+ 
+Clicking the `Set ROI` button will change the mouse cursor to a polygon drawing crosshair. Select points to define a polygon representing a region of interest in your image. Double-click to finalize the polygon. The polygon draw crosshairs will return to a normal mouse pointer once all ROIs have been defined. 
+
+The `Clear ROI` button will clear all defined ROIs. Use this if a mistake in ROI creation is made. 
+
+### Calculation Options
+The calculation options determine how the Green Chromatic Coordinate will be calculated for the selected ROI(s).
+
+More info soon. 
 
 # PhenoCam_toolkit
 ## Overview

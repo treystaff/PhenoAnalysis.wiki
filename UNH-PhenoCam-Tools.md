@@ -20,7 +20,9 @@ phenocamimageprocessor
 ```
 
 ### Pre-compiled Version
-Coming soon. 
+Pre-compiled versions of the PhenoCam Image Processor are available for Windows [32](http://phenocam.sr.unh.edu/data/software/w32.zip) and [64](http://phenocam.sr.unh.edu/data/software/w64.zip) bit systems, and [MacOSX](http://phenocam.sr.unh.edu/data/software/PhenoCamGUI_maci64.zip). Simply download the correct version for your system, and extract contents of the zipped download to an installation directory. 
+
+Once Extracted, run the included executable (`phenocamW[32/64]_pkg.exe` in windows or `run_PhenoCamGUI_maci64.sh` for Mac) and follow the self-guided directions. Note that you will need to install the MATLAB runtime libraries as part of the installation process. 
 
 ## Use
 

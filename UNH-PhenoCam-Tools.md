@@ -58,9 +58,22 @@ Finally, one has the option of changing the smoothing method. By default, the 90
 Once all calculation options are set, click the `Calculate` button. A 'Processing Images' progress window will open, after which the GCC time series will be plotted in the 'Time Series' frame in the bottom half of the application window. 
 
 ### Time Series Plot 
-Information about the time series plots. Coming soon. 
+Once calculated, a plot of raw GCC and smoothed GCC values for the specified ROI(s) will be displayed in the bottom half of the application window. 
+
+By default, raw and smoothed GCC data for all defined ROIs are shown. Unchecking one or more of the defaults and pressing the `Update Plot` button will appropriately update the displayed plot.
+
+Unchecking both the 'Gcc' and 'Gcc Smooth' options will make the 'Red', 'Green', and 'Blue' options available. Checking one or more of these will show how the red, green, and/or blue digital number values change over time. 
+
+## Saving Time Series Data
+One can save the results of the GCC calculations for all ROIs by going to File -> Save Time Series Data. A save file dialog will open, where a name should be specified. 
+
+Raw and smoothed GCC data are saved as comma delimited text files with the following naming structure:
+* raw-ROInum-SaveName.txt
+* smooth-ROInum-SaveName.txt
+
+Where ROInum is the ROI number (as shown in the ROI selection frame) and SaveName is the name given in the save file dialog.
 
 # PhenoCam_toolkit
-## Overview
+The PhenoCam_toolkit consists of MATLAB and Python functions for working with PhenoCam imagery. A brief description of these functions follows. 
 
-## Use
+Coming soon.

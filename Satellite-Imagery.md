@@ -6,4 +6,4 @@ Coming soon.
 
 # MODIS
 
-# Quickbird
+# DigitalGlobe

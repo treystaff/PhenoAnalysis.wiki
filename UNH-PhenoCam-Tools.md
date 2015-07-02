@@ -25,6 +25,8 @@ Pre-compiled versions of the PhenoCam Image Processor are available for Windows 
 Once Extracted, run the included executable (`phenocamW[32/64]_pkg.exe` in windows or `run_PhenoCamGUI_maci64.sh` for Mac) and follow the self-guided directions. Note that you will need to install the MATLAB runtime libraries as part of the installation process. 
 
 ## Use
+Note official usage notes are available in the PhenoCamGUI_UserGuide.pdf included in any download of the application. 
+
 The following sub-sections explain the use of the PhenoCam image processor GUI, in roughly the order of use. 
 
 ### Selecting imagery
@@ -40,10 +42,23 @@ Clicking the `Set ROI` button will change the mouse cursor to a polygon drawing 
 
 The `Clear ROI` button will clear all defined ROIs. Use this if a mistake in ROI creation is made. 
 
+If one wishes to save the ROI created using the `Set ROI` tool, go to File -> Save ROI. This will open a save file window. Created ROI(s) will be saved as a .tif image. 
+
 ### Calculation Options
 The calculation options determine how the Green Chromatic Coordinate will be calculated for the selected ROI(s).
 
-More info soon. 
+One should first set the hours of the day between which images will be used for calculating GCC values. This is specified using the `Hours:` dropdowns. 
+
+Next, a window size can be defined. The window determines the number of days used for smoothing the data with one of the methods listed at the bottom of the Calculation Options frame (90th perc., Mean, Median). A standard window size for the 90th percentile method is 3 days. 
+
+A threshold can also be defined using the dropdown next to `thresh`. This determines the minimum digital number value used in the calculations. A value of 15% is suggested.
+
+Finally, one has the option of changing the smoothing method. By default, the 90th percentile method is checked, as this is a commonly used technique. Unchecking the `90th perc.` checkbox will allow one to choose the `Mean` or `Median` options. 
+
+Once all calculation options are set, click the `Calculate` button. A 'Processing Images' progress window will open, after which the GCC time series will be plotted in the 'Time Series' frame in the bottom half of the application window. 
+
+### Time Series Plot 
+Information about the time series plots. Coming soon. 
 
 # PhenoCam_toolkit
 ## Overview

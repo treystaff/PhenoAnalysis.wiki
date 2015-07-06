@@ -76,4 +76,31 @@ Where ROInum is the ROI number (as shown in the ROI selection frame) and SaveNam
 # PhenoCam_toolkit
 The PhenoCam_toolkit consists of MATLAB and Python functions for working with PhenoCam imagery. A brief description of these functions follows. 
 
-Coming soon.
+## Python
+Note that the Python version of these functions requires numpy and PIL. 
+
+##### `get_dn_means(im, roimask)`
+Function returns the mean digital number values for an image/mask pair.
+Parameters:
+    im: an RGB PhenoCam image opened with the PIL module
+    roi: a B/W mask image opened with the PIL module. ROI must be the same size as im.
+Returns: 
+   [mean red ROI DN, 
+    mean green ROI DN, 
+    mean blue ROI DN] 
+
+Example: 
+```python
+from PIL import Image
+from phenocam_toolkit import get_dn_means
+
+# Open an RGB and roi image
+img = Image.open('/path/to/RGB/PhenoCam/image.jpg')
+roi = Image.open('/path/to/roi/image.tif')
+
+# Obtain the mean red, green, and blue digital number values of the image within the ROI
+[r_mean_roi, g_mean_roi, b_mean_roi] = get_dn_means(img,roi)
+```
+
+## MATLAB
+The MATLAB Phenocam toolkit is similar to the Python version (similar functions). More details soon. 

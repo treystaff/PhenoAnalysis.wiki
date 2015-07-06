@@ -77,17 +77,19 @@ Where ROInum is the ROI number (as shown in the ROI selection frame) and SaveNam
 The PhenoCam_toolkit consists of MATLAB and Python functions for working with PhenoCam imagery. A brief description of these functions follows. 
 
 ## Python
-Note that the Python version of these functions requires numpy and PIL. 
+Note that the Python version of these functions requires [numpy](http://www.numpy.org/) and [PIL](http://www.pythonware.com/products/pil/). 
 
-##### `get_dn_means(im, roimask)`
+#####`get_dn_means(im, roimask)`
 Function returns the mean digital number values for an image/mask pair.
-Parameters:
-    im: an RGB PhenoCam image opened with the PIL module
-    roi: a B/W mask image opened with the PIL module. ROI must be the same size as im.
-Returns: 
-   [mean red ROI DN, 
-    mean green ROI DN, 
-    mean blue ROI DN] 
+
+Parameters:  
+* im: an RGB PhenoCam image opened with the PIL module  
+* roi: a B/W mask image opened with the PIL module. ROI must be the same size as im. 
+ 
+Returns:   
+* [mean red ROI DN,   
+      mean green ROI DN,   
+      mean blue ROI DN]   
 
 Example: 
 ```python
@@ -100,6 +102,45 @@ roi = Image.open('/path/to/roi/image.tif')
 
 # Obtain the mean red, green, and blue digital number values of the image within the ROI
 [r_mean_roi, g_mean_roi, b_mean_roi] = get_dn_means(img,roi)
+```
+
+#####`fn2datetime(sitename, filename, irFlag=False)`
+Extracts date and time information from an image filename.  
+From the fn2datetime() documentation: 
+
+> Function to extract the datetime from a "standard" filename based on a
+ sitename.  Here we assume the filename format is the standard:
+
+>     sitename_YYYY_MM_DD_HHNNSS.jpg
+
+> So we just grab components from fixed positions.  If irFlag is 
+ True then the "standard" format is:
+
+>     sitename_IR_YYYY_MM_DD_HHNNSS.jpg
+
+Parameters:
+          
+* sitename - The PhenoCam site name of the image in question.   
+* filename - The filename of the image.  
+* irFlag - (Optional. False by default). Boolean value signaling if image is IR.  
+
+Returns:  
+* [Datetime](https://docs.python.org/2/library/datetime.html#datetime.datetime) object representing the date and time of the specified image.  
+
+Example:
+```python
+from phenocam_toolkit import fn2datetime
+
+# Lets first use an RGB PhenoCam image from the Harvard Forest site as an example. 
+sitename = 'harvard'
+filename = 'harvard_2014_03_03_120136.jpg'
+
+# Get the datetime
+RGB_datetime = fn2datetime(sitename, filename)
+
+# Now get the datetime of an IR image from the same site. 
+filename = 'harvard_IR_2014_03_03_120136.jpg'
+IR_datetime = fn2datetime(sitename, filename, irFlag = True)
 ```
 
 ## MATLAB

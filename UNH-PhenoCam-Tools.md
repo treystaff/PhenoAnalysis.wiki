@@ -79,7 +79,7 @@ The PhenoCam_toolkit consists of MATLAB and Python functions for working with Ph
 ## Python
 Note that the Python version of these functions requires [numpy](http://www.numpy.org/) and [PIL](http://www.pythonware.com/products/pil/). 
 
-#####`get_dn_means(im, roimask)`
+####`get_dn_means(im, roimask)`
 Function returns the mean digital number values for an image/mask pair.
 
 Parameters:  
@@ -104,7 +104,7 @@ roi = Image.open('/path/to/roi/image.tif')
 [r_mean_roi, g_mean_roi, b_mean_roi] = get_dn_means(img,roi)
 ```
 
-#####`fn2datetime(sitename, filename, irFlag=False)`
+####`fn2datetime(sitename, filename, irFlag=False)`
 Extracts date and time information from an image filename.  
 From the fn2datetime() documentation: 
 
@@ -143,7 +143,7 @@ filename = 'harvard_IR_2014_03_03_120136.jpg'
 IR_datetime = fn2datetime(sitename, filename, irFlag = True)
 ```
 
-#####`doy2date(year, doy, out='tuple')`
+####`doy2date(year, doy, out='tuple')`
 From the doy2date() documentation: 
 > Convert year and yearday into calendar date. Output is a tuple  
 > (out='tuple': default) ISO string (out='iso'), julian date  
@@ -163,6 +163,51 @@ from phenocam_toolkit import doy2date
 
 # Get year 2015, doy 186 as a Python datetime object
 date = doy2date(2015, 186, out='date')
+```
+
+####`date2doy(year, month, day)`
+Converts a year/month/day calendar date into a day of year (doy).
+Parameters:
+* year - An integer representing a year (e.g., 2015)
+* month - An integer representing a month of the year (e.g., 7)
+* day - An integer representing a day of the month (e.g., 6)
+
+Returns: 
+* An integer representing the day of the year of the given calendar date. 
+
+Example:
+
+```python
+from phenocam_toolkit import date2doy
+
+# Convert July 6th, 2015 to DOY
+doy = date2doy(2015, 7, 6)
+``` 
+
+####`datetime2fdoy(myDateTime)`
+Converts a datetime object into a fractional day of year (doy). **NOTE: THIS FUNCTION RETURNS QUESTIONABLE RESULTS. As Per comments included in the function:**
+
+>\# add a day so that doy 1.5 is Jan 1 at noon.  This matches  
+>\# sample output of Steve K. and Michael T. ???? Probably  
+>\# needs some attention! DOY is really integer in range 1-366.  
+>\# Here we get decimal between 1 and 367.  
+
+Parameters:
+* myDateTime - A python datetime object
+
+Returns:
+* A floating point value representing a fractional day of year
+
+Example:
+```Python
+import datetime
+from phenocam_toolkit import datetime2fdoy
+
+# Create a datetime object representing July 6th, 2015 at 11:56 AM
+date = datetime.datetime(2015, 7, 6, 11, 56)
+
+# Get the fdoy for the above datetime
+fdoy = datetime2fdoy(date)  # Returns 187.49722222222223
 ```
 
 ## MATLAB

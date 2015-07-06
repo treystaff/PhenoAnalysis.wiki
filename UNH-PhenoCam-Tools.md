@@ -46,6 +46,8 @@ Clicking the `Set ROI` button will change the mouse cursor to a polygon drawing 
 
 The `Clear ROI` button will clear all defined ROIs. Use this if a mistake in ROI creation is made. 
 
+Displayed ROIs are colored according to the order in which they are drawn. The first ROI is blue, the second red, and the third yellow.
+
 If one wishes to save the ROI created using the `Set ROI` tool, go to File -> Save ROI. This will open a save file window. Created ROI(s) will be saved as a .tif image. 
 
 ### Calculation Options
@@ -64,7 +66,7 @@ Finally, one has the option of changing the smoothing method. By default, the 90
 Once all calculation options are set, click the `Calculate` button. A 'Processing Images' progress window will open, after which the GCC time series will be plotted in the 'Time Series' frame in the bottom half of the application window. 
 
 ### Time Series Plot 
-Once calculated, a plot of raw GCC and smoothed GCC values for the specified ROI(s) will be displayed in the bottom half of the application window. 
+Once calculated, a plot of raw GCC and smoothed GCC values for the specified ROI(s) will be displayed in the bottom half of the application window. Note that the color of the GCC values correspond to the color of the drawn ROIs (first ROI is blue, second is red, third is yellow).
 
 ![](http://i.imgur.com/cxLN3L3.png)
 

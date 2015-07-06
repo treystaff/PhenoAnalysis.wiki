@@ -1,21 +1,41 @@
 # Working with Images in Python
 ## Reading images
-The misc submodule of the [scipy](http://www.scipy.org/) module contains useful functions for reading and writing images.
+The [phenocam_toolkit](https://github.com/treystaff/PhenoAnalysis/wiki/UNH-PhenoCam-Tools#phenocam_toolkit) uses the [PIL](http://effbot.org/imagingbook/pil-index.htm) module for image management. PIL has a number of functions for reading, writing and manipulating images. 
+
+```python
+from PIL import Image
+
+# Create a PIL image object
+PIL_img = Image.open('/path/to/PhenoCam/image.jpg')
+```
+
+Alternatively, the misc submodule of the [scipy](http://www.scipy.org/) module contains useful functions for reading and writing images.
+
+The ```imread``` function will directly read most common image formats into memory as a [numpy](http://www.numpy.org/) matrix. 
 
 ```python
 from scipy import misc
-```
 
-The ```imread``` function will read most common image formats into memory as a [numpy](http://www.numpy.org/) matrix. 
-
-```python
 # Read an image
 img = misc.imread('/path/to/phenocam/image.jpg')
 ```
 
 ## Accessing Image data
+RGB PhenoCam images are composed of three bands: Red, Green, and Blue. 
 
-RGB PhenoCam images are composed of three bands: Red, Green, and Blue. Each band can be separately accessed from the numpy matrix. Note that the matrix may be indexed in the following fashion: [row,column,band] 
+PIL image objects can be split into the image's constituent bands, which can then be converted into numpy arrays:
+```python
+import numpy as np
+
+# Split the PIL image into three bands
+PIL_red, PIL_green, PIL_blue = PIL_img.split()
+
+# Read each PIL band as a numpy array
+red = np.asarray(PIL_red)
+green = np.asarray(PIL_green)
+blue = np.asarray(PIL_blue)
+```
+If the bands are not split before being read as a numpy matrix (as with the `misc.imread()` function), each band can be separately accessed from the numpy matrix. Note that the matrix may be indexed in the following fashion: [row,column,band] 
 
 ```python
 # Separate each of the three image bands for further processing
@@ -25,6 +45,11 @@ blue = img[:,:,2]
 
 # Extract the image's header (first 85 rows)
 header = img[0:85,:,:]
+```
+
+Note that, by default, reading images into numpy arrays will result in an array with a uint8 datatype. For most calculations, one may wish to change the datatype to float. One can change the datatype of a numpy array in the following fashion:  
+```python
+img = img.astype(np.float)
 ```
 
 ## Masking an image

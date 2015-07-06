@@ -31,7 +31,7 @@ header = img[0:85,:,:]
 Coming soon
 
 ## Batch processing PhenoCam images
-The python [PhenoCam toolkit](https://github.com/tmilliman/phenocam_toolkit/blob/master/python/phenocam_toolkit.py) contains convenient functions for batch processing PhenoCam images. 
+The python [PhenoCam toolkit](https://github.com/treystaff/PhenoAnalysis/wiki/UNH-PhenoCam-Tools#phenocam_toolkit) contains convenient functions for batch processing PhenoCam images. 
 
 ### Finding images
 Given a directory containing extracted image archive(s) downloaded from the PhenoCam website, the [getsiteimglist()](https://github.com/treystaff/PhenoAnalysis/wiki/UNH-PhenoCam-Tools#getsiteimglistarchive_dir-sitename-startdt-enddt-getir) function will return a list of paths to PhenoCam images contained within the directory. 

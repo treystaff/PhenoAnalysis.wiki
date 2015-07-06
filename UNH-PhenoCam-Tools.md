@@ -74,7 +74,7 @@ Raw and smoothed GCC data are saved as comma delimited text files with the follo
 Where ROInum is the ROI number (as shown in the ROI selection frame) and SaveName is the name given in the save file dialog.
 
 # PhenoCam_toolkit
-The PhenoCam_toolkit consists of MATLAB and Python functions for working with PhenoCam imagery. A brief description of these functions follows. 
+The [phenocam_toolkit](https://github.com/tmilliman/phenocam_toolkit/blob/master/python/phenocam_toolkit.py) consists of MATLAB and Python functions for working with PhenoCam imagery. A brief description of these functions follows. 
 
 ## Python
 Note that the Python version of these functions requires [numpy](http://www.numpy.org/) and [PIL](http://www.pythonware.com/products/pil/). 

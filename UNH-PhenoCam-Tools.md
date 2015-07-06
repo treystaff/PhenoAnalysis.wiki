@@ -210,5 +210,34 @@ date = datetime.datetime(2015, 7, 6, 11, 56)
 fdoy = datetime2fdoy(date)  # Returns 187.49722222222223
 ```
 
+####`getsiteimglist(archive_dir, sitename, startDT, endDT, getIR)`
+Returns a list of full-paths to PhenoCam images contained within an [archive directory](https://github.com/treystaff/PhenoAnalysis/wiki/Obtaining-PhenoCam-Images#example). **NOTE: This function may be considered inefficient and could be significantly improved with use of the glob module. Relatively fast nevertheless.**
+
+Parameters:
+* archive_dir - String giving full path to a PhenoCam archive directory (this directory should include folders named after PhenoCam sitenames, under which Phenocam images are stored by date). 
+* startDT - (Optional. Default: datetime.datetime(1990,1,1,0,0,0)). Datetime object representing start date and time to return images for. 
+* endDT - (Optional. Default: datetime.datetime.now()). Datetime object representing end date and time to return images for. 
+* getIR - (Optional. Default: False). True if IR images should be returned instead of RGB images.
+
+Returns: 
+* List of strings representing the full paths to phenocam images. 
+
+Example:
+```python
+import datetime
+from phenocam_toolkit import getsiteimglist
+
+# Lets use Harvard forest as an example
+archive_dir = '/path/to/phenocamdata/'
+sitename = 'harvard'
+
+# Get images between June 2011 and the present.
+start = datetime.datetime(2011,6,1,1)
+
+# Get the RGB image list:
+rgb_paths = getsiteimglist(archive_dir, sitename, startDT=start)
+```
+For another example, see [Finding images](https://github.com/treystaff/PhenoAnalysis/wiki/Working-with-PhenoCam-Images#finding-images)
+
 ## MATLAB
 The MATLAB Phenocam toolkit is similar to the Python version (similar functions). More details soon. 

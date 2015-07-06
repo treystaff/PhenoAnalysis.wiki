@@ -53,7 +53,24 @@ img = img.astype(np.float)
 ```
 
 ## Masking an image
-Coming soon
+Regions of Interest (ROIs) are commonly used to select areas in PhenoCam images from which to calculate common measures of greenness. ROIs are represented as mask images, and are easily used in Python. 
+
+An example of a PhenoCam image is shown below: 
+![kansas](http://i.imgur.com/bvPatW5.jpg)
+
+This image's mask is shown below:
+![mask](http://i.imgur.com/u4qOEkr.png)
+
+The mask image is a binary black and white image, where white areas (True / value of 1) are areas that are being masked - usually sky and non-vegetated areas. Black areas (False / value of 0) are those areas of the image that will not be masked for further processing. 
+
+**Note: The PhenoCam image and its mask image MUST share the same dimensions (height and width)!**
+
+Using the mask above, the PhenoCam image would look like what is shown below:
+![masked image](http://i.imgur.com/IKF5AvC.jpg)
+
+Masking an image in python is easily accomplished using numpy's [Masked Array](http://docs.scipy.org/doc/numpy/reference/maskedarray.html)
+
+Details soon...
 
 ## Batch processing PhenoCam images
 The python [PhenoCam toolkit](https://github.com/treystaff/PhenoAnalysis/wiki/UNH-PhenoCam-Tools#phenocam_toolkit) contains convenient functions for batch processing PhenoCam images. 

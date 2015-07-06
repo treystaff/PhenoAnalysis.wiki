@@ -4,6 +4,8 @@ The University of New Hampshire hosts some tools for working with PhenoCam image
 ## Overview
 The PhenoCam Image Processor is a MATLAB application with a Graphical User Interface. This tool is designed to allow the user to easily browse PhenoCam images, define regions of interest, and calculate a time series of  Green Chromatic Coordinate values.
  
+![PhenoCam GUI](http://i.imgur.com/d8ku9CA.png)
+
 ## Installation
 Note: official installation notes are available in the PhenoCamGUI_UserGuide.pdf included in any download of the application. 
 
@@ -33,7 +35,9 @@ The following sub-sections explain the use of the PhenoCam image processor GUI, 
 Clicking on the `Set Dir` button will open a directory selection window. Select a directory containing a **SINGLE** year's worth of image data. The GUI is designed for working with one year of data at a time, and will throw an error if an incompatible directory structure is encountered. 
 
 ### Changing the displayed image
-On the right-hand side of the application, under the 'Input' frame and below the `Set ROI` and `Clear ROI` buttons, is a list of images found after setting the input directory. Clicking on an image's name will change the displayed image to that image.
+On the right-hand side of the application, under the 'Input' frame and below the `Set ROI` and `Clear ROI` buttons, is a list of images found after setting the input directory.
+![](http://i.imgur.com/UUpbuST.png)
+Clicking on an image's name will change the displayed image to that image.
 
 ### ROI Creation
 Up to three ROIs can be drawn in the image for analysis. To set the number of ROIs, use the dropdown next to the `Set Dir` button.
@@ -46,6 +50,8 @@ If one wishes to save the ROI created using the `Set ROI` tool, go to File -> Sa
 
 ### Calculation Options
 The calculation options determine how the Green Chromatic Coordinate will be calculated for the selected ROI(s).
+
+![Calculation Options](http://i.imgur.com/OhkJown.png)
 
 One should first set the hours of the day between which images will be used for calculating GCC values. This is specified using the `Hours:` dropdowns. 
 
@@ -60,10 +66,12 @@ Once all calculation options are set, click the `Calculate` button. A 'Processin
 ### Time Series Plot 
 Once calculated, a plot of raw GCC and smoothed GCC values for the specified ROI(s) will be displayed in the bottom half of the application window. 
 
+![](http://i.imgur.com/cxLN3L3.png)
+
 By default, raw and smoothed GCC data for all defined ROIs are shown. Unchecking one or more of the defaults and pressing the `Update Plot` button will appropriately update the displayed plot.
 
 Unchecking both the 'Gcc' and 'Gcc Smooth' options will make the 'Red', 'Green', and 'Blue' options available. Checking one or more of these will show how the red, green, and/or blue digital number values change over time. 
-
+![](http://i.imgur.com/W6xleYa.png)
 ## Saving Time Series Data
 One can save the results of the GCC calculations for all ROIs by going to File -> Save Time Series Data. A save file dialog will open, where a name should be specified. 
 

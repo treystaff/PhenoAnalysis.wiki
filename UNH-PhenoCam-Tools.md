@@ -143,5 +143,27 @@ filename = 'harvard_IR_2014_03_03_120136.jpg'
 IR_datetime = fn2datetime(sitename, filename, irFlag = True)
 ```
 
+#####`doy2date(year, doy, out='tuple')`
+From the doy2date() documentation: 
+> Convert year and yearday into calendar date. Output is a tuple  
+> (out='tuple': default) ISO string (out='iso'), julian date  
+> (out='julian'), or python date object (out='date')
+
+Parameters:
+* year - An int representing a year (e.g., 2015)
+* doy - An int representing a day of the year (e.g., July 5, 2015 is doy 186)
+* out - (Optional. Default: 'tuple') a string specifying output date format. ('tuple', 'iso', 'julian', or 'date')
+
+Returns:
+* Date information formatted per the 'out' parameter. 
+
+Example: 
+```python
+from phenocam_toolkit import doy2date
+
+# Get year 2015, doy 186 as a Python datetime object
+date = doy2date(2015, 186, out='date')
+```
+
 ## MATLAB
 The MATLAB Phenocam toolkit is similar to the Python version (similar functions). More details soon. 

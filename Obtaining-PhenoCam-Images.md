@@ -41,4 +41,11 @@ The archive will be extracted to a folder phenocamdata/ with the following direc
 
  In other words, at the topmost level is a folder named after the site, followed by a folder for each year, within which is a folder for each month of downloaded data. Each month folder contains the PhenoCam images downloaded for that month. 
 
-More details soon...
+## PhenoCam image filename conventions
+PhenoCam images have a standard naming convention which allows one to quickly recognize the origin, date, and time of any PhenoCam image.   
+
+The standard filename convention for RGB PhenoCam images is:
+> sitename_YYYY_MM_DD_HHNNSS.jpg
+
+The standard filename convention for IR PhenoCam images is:
+> sitename_IR_YYYY_MM_DD_HHNNSS.jpg

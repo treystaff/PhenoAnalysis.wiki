@@ -68,7 +68,43 @@ For PhenoCams that include an 'IR View,' it is possible to create an NDVI image 
 
 It should be noted that the 'IR View' available through standard Stardot SC PhenoCam cameras is obtained by **removing** the IR filter from the CCD, thus exposing the camera to IR radiation that would otherwise be filtered out. The IR image is thus not a perfect comparison to other remote sensing instruments with IR sensors, as the IR image is also sensitive to the RGB portions of the spectrum.    
 
-More soon. 
+Example:  
+Given the two PhenoCam images from the ninemileprairie site, create an NDVI image using Python.
+![RGB/IR pair](http://i.imgur.com/7oz7gxa.png)
 
+```python
+from PIL import Image
+import numpy as np
+from matplotlib import pyplot as plt  # For image viewing
+
+# Open an RGB and IR PhenoCam image
+rgb_img = Image.open('/path/to/rgb/PhenoCam/image.jpg')
+ir_img = Image.open('/path/to/ir/PhenoCam/image.jpg')
+
+# Get the red band from the rgb image, and open it as a numpy matrix
+r,_,_ = rgb_img.split()
+r = np.asarray(r, datatype=float)
+
+# Get one of the IR image bands (all bands should be same)
+ir,_,_ = ir_img.split()
+ir = np.asarray(ir, datatype=float)
+
+# Remove the header from the image
+header = r[0:85,:]
+r = r[85:,:]
+ir = ir[85:,:]
+
+# Create a numpy matrix of zeros to hold the calculated NDVI values for each pixel
+ndvi = np.zeros(r.size)  # The NDVI image will be the same size as the input image
+
+# Calculate NDVI
+ndvi = np.true_divide(np.subtract(ir, r), np.add(ir, r))
+
+# Display the results
+plt.plot(ndvi)
+plt.colorbar()
+plt.show()  # Results shown below
+```
+![NDVI Image](http://i.imgur.com/UzoFKzC.png?1)
 # Other measures
 Other measures of greenness may include the Simple Vegetation Index, EVI, VARIgreen,  etc. Details coming soon. 

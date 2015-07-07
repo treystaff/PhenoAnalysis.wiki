@@ -106,5 +106,18 @@ plt.colorbar()
 plt.show()  # Results shown below
 ```
 ![NDVI Image](http://i.imgur.com/UzoFKzC.png?1)
+
+Alternatively, the create_ndvi function can be utilized to create ndvi images from PhenoCam RGB/IR pairs. 
+```python
+from scipy import misc
+from greenness import create_ndvi
+
+# Open the RGB and IR images
+rgb = misc.imread('/path/to/rgb/PhenoCam/image.jpg')
+ir = misc.imread('/path/to/IR/PhenoCam/image.jpg')
+
+# Get the NDVI image
+ndvi = create_ndvi(rgb, ir, saveto = '/path/to/save/ndvi/image.jpg')
+```
 # Other measures
 Other measures of greenness may include the Simple Vegetation Index, EVI, VARIgreen,  etc. Details coming soon. 

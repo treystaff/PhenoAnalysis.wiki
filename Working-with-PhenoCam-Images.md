@@ -70,7 +70,32 @@ Using the mask above, the PhenoCam image would look like what is shown below:
 
 Masking an image in python is easily accomplished using numpy's [Masked Array](http://docs.scipy.org/doc/numpy/reference/maskedarray.html)
 
-Details soon...
+Example:
+```python
+import numpy as np
+from PIL import Image
+
+# Open the PhenoCam and ROI images
+img = Image.open('/path/to/PhenoCam/image.jpg')
+roi = Image.open('/path/to/ROI/image.jpg')
+
+# Load the image data and split into individual RGB bands
+r,g,b = img.split()
+r = np.asarray(r, dtype=float)
+g = np.asarray(g, dtype=float)
+b = np.asarray(b, dtype=float)
+
+# load the ROI image data as a numpy array
+roi = asarray(roi, dtype=bool)
+
+# Create masked versions of the r/g/b bands:
+r_masked = np.ma.array(r, mask = roi)
+g_masked = np.ma.arary(g, mask = roi)
+b_masked = np.ma.array(b, mask = roi)
+
+# The masked bands can now be used in calculations:
+mean_r_masked = r_masked.mean()
+```
 
 ## Batch processing PhenoCam images
 The python [PhenoCam toolkit](https://github.com/treystaff/PhenoAnalysis/wiki/UNH-PhenoCam-Tools#phenocam_toolkit) contains convenient functions for batch processing PhenoCam images. 

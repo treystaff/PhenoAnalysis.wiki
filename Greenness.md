@@ -59,6 +59,7 @@ About Per90 and its calculation. Coming soon.
 About Excess greenness and its calculation. Coming soon. 
 
 # NDVI
+## About
 The Normalized Difference Vegetation Index (NDVI) is a common measure of vegetation health. The NDVI is calculated using the red and near-infrared parts of the spectrum:
 ```
 NDVI = (NIR - Red) / (NIR + Red)
@@ -66,8 +67,14 @@ NDVI = (NIR - Red) / (NIR + Red)
 
 For PhenoCams that include an 'IR View,' it is possible to create an NDVI image using the RGB and IR images with the same timestamps. 
 
-It should be noted that the 'IR View' available through standard Stardot SC PhenoCam cameras is obtained by **removing** the IR filter from the CCD, thus exposing the camera to IR radiation that would otherwise be filtered out. The IR image is thus not a perfect comparison to other remote sensing instruments with IR sensors, as the IR image is also sensitive to the RGB portions of the spectrum.    
+It should be noted that the 'IR View' available through standard Stardot SC PhenoCam cameras is obtained through the use of an IR filter. During regular RGB mode, the IR filter is in place, blocking IR radiation from striking the CCD array. While in IR mode, the filter is removed, allowing infrared radiation to reach the CCD array. The IR image is thus not a perfect comparison to other remote sensing instruments with dedicated IR sensors. 
+[RGB Spectral Properties](http://www.stardot.com/kb/index.php?View=entry&EntryID=150): 
+![](http://www.stardot.com/kb_upload/image/spectral_5M.jpg)  
 
+IR filter properties:
+![](http://i.imgur.com/Gts7PPZ.jpg)
+
+## Calculation
 Example:  
 Given the two PhenoCam images from the ninemileprairie site, create an NDVI image using Python.
 ![RGB/IR pair](http://i.imgur.com/7oz7gxa.png)

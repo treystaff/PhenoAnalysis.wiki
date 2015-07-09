@@ -96,11 +96,6 @@ r = np.asarray(r, datatype=float)
 ir,_,_ = ir_img.split()
 ir = np.asarray(ir, datatype=float)
 
-# Remove the header from the image
-header = r[0:85,:]
-r = r[85:,:]
-ir = ir[85:,:]
-
 # Create a numpy matrix of zeros to hold the calculated NDVI values for each pixel
 ndvi = np.zeros(r.size)  # The NDVI image will be the same size as the input image
 

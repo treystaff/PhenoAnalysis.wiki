@@ -147,6 +147,7 @@ dates = []  # A list for the dates of the images we calculate gcc for
 # Process each of the files found above.
 for file in files:
   # Determine the current image's date
+  filename = os.path.split(os.path.splitext(file)[0])[1] + '.jpg'
   date = fn2datetime(sitename, file)
 
   # Add the date to the dates list

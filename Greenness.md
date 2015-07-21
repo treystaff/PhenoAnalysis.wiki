@@ -80,6 +80,8 @@ to the date/time of the gcc values in 'gcc'
 per90_gcc, per90_dates = per90(dates, gcc)
 ```
 
+A figure showing raw and per90 GCC values between the hours of 10:00 AM and 2:00 PM for the [kansas](http://phenocam.sr.unh.edu/webcam/sites/kansas/) PhenoCam site is shown below: 
+![](http://i.imgur.com/x7cA0OB.png)
 # Excess Greenness
 About Excess greenness and its calculation. Coming soon. 
 

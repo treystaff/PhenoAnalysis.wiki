@@ -10,6 +10,8 @@ From the data webpage, images from any PhenoCam site can be bulk-downloaded acco
 * End Time of Day: Cutoff time for obtaining images. As with Start Time of Day, times are in 24 hour HH:MM format. An end time of 2 PM would be represented as 14:00.
 * IR Images: Check this option if you wish to download IR imagery, if available. Checking this option will ONLY download IR images. If you wish to obtain both IR and RGB images, submit two requests (one with and without the IR flag checked)
 
+It should be noted that downloads are limited to 1 GB in size. For obtaining large time-series of images, it is recommended that one limit downloads to shorter spans of time and/or limit the hours of day for which to obtain images. For example, one may need to download five years worth of data two months at a time. 
+
 ## Example:
 If one desired to obtain all RGB images from the harvard PhenoCam site between 11 AM and 2:30 PM for the 2011 year, the parameters explained above would be filled out as follows:
 

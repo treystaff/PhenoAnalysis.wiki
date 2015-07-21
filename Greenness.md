@@ -2,9 +2,7 @@ Information about determining and interpreting the 'greenness' of PhenoCam image
 
 # The Green Chromatic Coordinate (GCC)
 ## About
-The Green Chromatic Coordinate is a widely used measure of greenness in PhenoCam images. The GCC 
-
- GCC represents the proportion of green within an area of interest in a standard RGB PhenoCam image.
+The Green Chromatic Coordinate is a widely used measure of greenness in PhenoCam images. The GCC is a non-linear transformation of the camera's measured green digital numbers to values representing the proportion of the greenness measured. GCC is thus an easy to understand (think percent green) measure which directly corresponds to the changing levels of green pigmentation in vegetation. The use of GCC has also been shown to reduce the influence of differences in scene illumination between images. Indeed, [Sonnentag et al.](http://picturepost.unh.edu/resources/Sonnentagetal2012.pdf) found that weather-induced changes in scene illumination were 'largely suppressed' when using GCC. 
 
 ## Calculation
 GCC is easily calculated:

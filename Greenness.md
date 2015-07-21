@@ -72,7 +72,10 @@ An example of how to obtain per90 GCC using the per90() function of [greenness.p
 
 ```python
 from greenness import per90
-# COMING SOON..
+'''
+Given the variable 'gcc' is a list of gcc values and the variable 'dates' is a list of datetime objects corresponding to the date/time of the gcc values in 'gcc'
+'''
+per90_gcc, per90_dates = per90(dates, gcc)
 ```
 
 # Excess Greenness

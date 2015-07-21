@@ -83,6 +83,8 @@ IR filter properties:
 ![](http://i.imgur.com/Gts7PPZ.jpg)
 
 ## Calculation
+NOTE: THIS EXAMPLE DOES NOT UTILIZE THE METHOD DESCRIBED ABOVE BY Petach et al. The following calculation of NDVI can be considered a rough approximation. 
+
 Example:  
 Given the two PhenoCam images from the ninemileprairie site, create an NDVI image using Python.
 ![RGB/IR pair](http://i.imgur.com/7oz7gxa.png)

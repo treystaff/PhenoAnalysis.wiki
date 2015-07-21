@@ -68,12 +68,14 @@ Although GCC is a relatively strong indicator of greenness under varying illumin
 This method is also broadly insufficient, however. Sonnentag et al., therefore, proposes the use of a 90th percentile method, per90. According to Sonnentag et al., taking the 90th Percentile of all daytime GCC values over a 3 day window, and assigning that value to the center day (such that there is one observation per 3 days), results in a significantly better signal that produces a 34% lower RMSE between observed GCC and fitted Loess curves.   
 
 ## Calculation
-An example of how to obtain per90 GCC using the per90() function of [greenness.py](https://github.com/treystaff/PhenoAnalysis/blob/master/Python/greenness.py) is shown below:
+An example of how to obtain per90 GCC using the per90() function of [greenness.py](https://github.com/treystaff/PhenoAnalysis/blob/master/Python/greenness.py) is shown below. A more detailed example will come later...
 
 ```python
 from greenness import per90
 '''
-Given the variable 'gcc' is a list of gcc values and the variable 'dates' is a list of datetime objects corresponding to the date/time of the gcc values in 'gcc'
+Given the variable 'gcc' is a list of gcc values and the   
+variable 'dates' is a list of datetime objects corresponding  
+to the date/time of the gcc values in 'gcc'
 '''
 per90_gcc, per90_dates = per90(dates, gcc)
 ```

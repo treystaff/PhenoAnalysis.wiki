@@ -2,7 +2,9 @@ Information about determining and interpreting the 'greenness' of PhenoCam image
 
 # The Green Chromatic Coordinate (GCC)
 ## About
-The Green Chromatic Coordinate is a widely used measure of greenness in PhenoCam images. GCC represents the proportion of green within an area of interest in a standard RGB PhenoCam image.
+The Green Chromatic Coordinate is a widely used measure of greenness in PhenoCam images. The GCC 
+
+ GCC represents the proportion of green within an area of interest in a standard RGB PhenoCam image.
 
 ## Calculation
 GCC is easily calculated:
@@ -68,7 +70,13 @@ NDVI = (NIR - Red) / (NIR + Red)
 For PhenoCams that include an 'IR View,' it is possible to create an NDVI image using the RGB and IR images with the same timestamps. 
 
 It should be noted that the 'IR View' available through standard Stardot SC PhenoCam cameras is obtained through the use of an IR filter. During regular RGB mode, the IR filter is in place, blocking IR radiation from striking the CCD array. While in IR mode, the filter is removed, allowing infrared radiation to reach the CCD array. The IR image is thus not a perfect comparison to other remote sensing instruments with dedicated IR sensors. 
-[RGB Spectral Properties](http://www.stardot.com/kb/index.php?View=entry&EntryID=150): 
+
+The NIR component can nevertheless be isolated from the visible component. As described by [Petach et al., 2014](http://harvardforest.fas.harvard.edu/sites/harvardforest.fas.harvard.edu/files/publications/pdfs/Petach_AgriForestMeteor_2014.pdf):
+
+> ![](http://i.imgur.com/dzx6Y93.png)
+
+
+[RGB Spectral Properties](http://www.stardot.com/kb/index.php?View=entry&EntryID=150):   
 ![](http://www.stardot.com/kb_upload/image/spectral_5M.jpg)  
 
 IR filter properties:

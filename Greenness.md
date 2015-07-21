@@ -11,6 +11,14 @@ GCC is easily calculated:
 GCC = Green / (Green + Red + Blue)
 ```
 
+Note that the red and blue chromatic coordinates can likewise be calculated:
+```
+RCC = Red / (Green + Red + Blue)
+BCC = Red / (Green + Red + Blue)
+```
+
+The Red Chromatic Coordinate has been investigated for its use in studying autumn phenology in some environments. Sonnentag et al., for example, found that the RCC followed a pattern opposite to GCC in the autumn for Red Oak leaves.  
+
 The mean GCC for a PhenoCam image can be calculated in Python as follows:
 
 ```python

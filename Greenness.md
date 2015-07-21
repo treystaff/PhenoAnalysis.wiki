@@ -36,15 +36,6 @@ blue = img[:,:,2].mean()
 img_gcc = green / (green + red + blue)
 ```
 
-Alternatively, one can use the mean_gcc() function included in greenness.py:
-
-```python
-from greenness import mean_gcc  # greenness.py from PhenoAnalysis/Python/greenness.py 
-
-# Calculate mean GCC
-img_gcc = mean_gcc(img)
-```
-
 Or, using the [phenocam_toolkit's get_dn_means()](https://github.com/treystaff/PhenoAnalysis/wiki/UNH-PhenoCam-Tools#get_dn_meansim-roimask) function:
 ```python
 from PIL import Image
@@ -60,6 +51,16 @@ roi = Image.open('/path/to/roi/image.tif')
 # Calculate the mean GCC value
 masked_gcc = g_mean_roi / (r_mean_roi + g_mean_roi, + b_mean_roi)
 ```
+
+Alternatively, one can use the mean_gcc() function included in greenness.py:
+
+```python
+from greenness import mean_gcc  # greenness.py from PhenoAnalysis/Python/greenness.py 
+
+# Calculate mean GCC
+img_gcc = mean_gcc(img, roi)
+```
+
 # Per90
 About Per90 and its calculation. Coming soon. 
 

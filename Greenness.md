@@ -19,7 +19,7 @@ BCC = Blue / (Green + Red + Blue)
 
 The Red Chromatic Coordinate has been investigated for its use in studying autumn phenology in some environments. Sonnentag et al., for example, found that the RCC followed a pattern opposite to GCC in the autumn for Red Oak leaves.  
 
-The mean GCC for a PhenoCam image can be calculated in Python as follows:
+Analysis of PhenoCam images using GCC typically involves finding the mean GCC value for a region of interest within the image. The mean GCC for a PhenoCam image can be calculated in Python as follows:
 
 ```python
 from scipy import misc

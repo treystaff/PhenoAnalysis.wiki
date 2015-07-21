@@ -62,7 +62,18 @@ img_gcc = mean_gcc(img, roi)
 ```
 
 # Per90
-About Per90 and its calculation. Coming soon. 
+## About
+Although GCC is a relatively strong indicator of greenness under varying illumination conditions, relying on 'raw' GCC values alone will result in GCC time series marred by noise from varied weather conditions. A common method for minimizing variance in GCC includes calculating the mean GCC over an ROI for only mid-day images. Such images tend to have less variability, day to day, than other times of the day. 
+
+This method is also broadly insufficient, however. Sonnentag et al., therefore, proposes the use of a 90th percentile method, per90. According to Sonnentag et al., taking the 90th Percentile of all daytime GCC values over a 3 day window, and assigning that value to the center day (such that there is one observation per 3 days), results in a significantly better signal that produces a 34% lower RMSE between observed GCC and fitted Loess curves.   
+
+## Calculation
+An example of how to obtain per90 GCC using the per90() function of [greenness.py](https://github.com/treystaff/PhenoAnalysis/blob/master/Python/greenness.py) is shown below:
+
+```python
+from greenness import per90
+# COMING SOON..
+```
 
 # Excess Greenness
 About Excess greenness and its calculation. Coming soon. 

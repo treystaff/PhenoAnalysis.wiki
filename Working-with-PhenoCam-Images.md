@@ -53,7 +53,13 @@ img = img.astype(np.float)
 ```
 
 ## Masking an image
-Regions of Interest (ROIs) are commonly used to select areas in PhenoCam images from which to calculate common measures of greenness. ROIs are represented as mask images, and are easily used in Python. 
+Regions of Interest (ROIs) are commonly used to select areas in PhenoCam images from which to calculate common measures of greenness. Camera digital number values are averaged across the ROI to calculate averaged measures, such as GCC. 
+
+ROIs are usually selected in the image foreground, and should incorporate primarily the vegetation type of interest. Multiple ROIs covering different areas of the image can be defined, allowing one to examine multiple greenness signals from a single site (e.g., Richardson et al., 2009). This is particularly useful in situations where one is interested in tracking the greenness of two or more vegetation types with different phenological cycles. Petach et al., for example, defined separate ROIs for coniferous and deciduous vegetation present in the 'harvardbarn' site. Time series of GCC for the two ROIs showed considerable differences between the two signals (e.g., due to continuous foliage on coniferous trees) (Petach et al., 2014). To prevent mixed signals from differing vegetation types, it is therefore desirable to limit non-target vegetation in selected ROIs. 
+
+The use of ROIs is a valuable tool in the analysis of time series of PhenoCam images, but care must be taken in applying ROIs over long time series. Shifts in the PhenoCam's field of view due to strong winds or adjustments made during maintenance may cuase ROIS defined with previously captured imagery to no longer align with the actual area of interest. If this is the case, one may need to define ROIs for use over known time periods. 
+
+ROIs are represented as mask images, and are easily used in Python. 
 
 An example of a PhenoCam image is shown below: 
 ![kansas](http://i.imgur.com/bvPatW5.jpg)

@@ -29,7 +29,11 @@ The Earth Explorer also has options for searching by address, Landsat Path/Row c
 
 After an area of interest has been defined, one should choose a date range that matches the time frame of interest. If one is interested in comparing Landsat imagery to PhenoCam data from a site that has collected imagery between July 2012 and the present, for example, one would wish to search for landsat images fromm July 2012 to the present date. 
 
-Once the area of interest and date range have been set, clicking the `Data Sets` button or tab will bring you to a data set selection menu. To search for Landsat surface reflectance data sets, expand the "Landsat CDR" option and checkmark the Landsat surface reflectance products one wishes to search for. When one is done selecting datasets, click the `Results` button to view results that match the area, time, and dataset parameters previously set. 
+Once the area of interest and date range have been set, clicking the `Data Sets` button or tab will bring you to a data set selection menu. To search for Landsat surface reflectance data sets, expand the "Landsat CDR" option and checkmark the Landsat surface reflectance products one wishes to search for.
+
+![EE dataset selection](http://i.imgur.com/yFRcHeS.png)
+
+When one is done selecting datasets, click the `Results` button to view results that match the area, time, and dataset parameters previously set. 
 
 more coming soon...
 

@@ -33,7 +33,15 @@ Once the area of interest and date range have been set, clicking the `Data Sets`
 
 ![EE dataset selection](http://i.imgur.com/yFRcHeS.png)
 
-When one is done selecting datasets, click the `Results` button to view results that match the area, time, and dataset parameters previously set. 
+When one is done selecting datasets, one may either select additional criteria, or click the `Results` button to view results that match the area, time, and dataset parameters previously set. 
+
+The Additional Criteria tab includes options for searching for Landsat Scene ID, WRS path and row, sensor type, data type level, percent cloud cover, and acquisition time of day. One may wish to search only for Landsat scenes with less than 70% cloud cover to help remove scenes that have clouds obscuring the PhenoCam area of interest. Given the relatively large area covered by the Landsat image footprint, however, a higher percent cloud cover may not matter if the small footprint of the PhenoCam of interest is mostly cloud free. 
+
+Once one has reached the Results tab, a list of Landsat scenes matching previously set search parameters is populated. If more than one data set was selected in the Data Sets tab (e.g., Landsat 7 and Landsat 8 Surface Reflectance), the list of results will only include scenes from **one** data set at a time. One may use the dropdown under 'Data Set' to switch data sets. 
+
+![EE Results Tab](http://i.imgur.com/UfRdzpR.png)
+
+
 
 more coming soon...
 

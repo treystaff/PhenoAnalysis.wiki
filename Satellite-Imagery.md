@@ -57,7 +57,7 @@ If one is downloading more than a few images at a time, it may be desirable to u
 
 There are two options for bulk downloading 'High Level Science Data Products' such as Landsat Surface Reflectance images:
 
-1) The Firefox Browser's [DownloadThemAll utility](http://landsat.usgs.gov/documents/dta_user_guide.pdf).
+1) The Firefox Browser's [DownloadThemAll utility](http://landsat.usgs.gov/documents/dta_user_guide.pdf).  
 2) The [ESPA Bulk Download Client](http://landsat.usgs.gov/documents/ESPA_Bulk_Downloader_User.pdf)
 
 ## Using the Surface Reflectance Product
@@ -130,7 +130,39 @@ clip_raster(path_to_raster, path_to_out_ras, path_to_shapefile)
 Clipping the Landsat raster images can save space and significantly improve processing time.
 
 ### SCENEID_cfmask.tif
-Details about the cfmask coming soon...
+The cfmask band included with the Landsat surface reflectance product provides information about the status of each pixel in the Landsat scene. Depending on a pixel's conditions, a pixel will be assigned one of the following numerical values:
+
+* 255: Fill (no data)
+* 0: Clear
+* 1: Water
+* 2: Shadow
+* 3: Snow
+* 4: Cloud
+
+The cfmask may therefore be used to mask unwanted pixels during analysis. One may wish, for example, to calculate mean NDVI over the PhenoCam's field of view for only pixels that have a value of 0 (clear). This is especially important for Landsat scenes including clouds.
+
+One can create masks in most image processing software. Alternatively, a mask can be generated with unpack_landsat.py's cfmask_to_mask function, which can then be used with numpy's [maskedarray](http://docs.scipy.org/doc/numpy/reference/maskedarray.html):
+
+```python
+import gdal
+from unpack_landsat import cfmask_to_mask
+
+# Open the cfmask band
+cfmask_raster = gdal.Open('/path/to/landsat/cfmask.tif')
+
+# Convert to a binary numpy array:
+mask = cfmask_to_mask(cfmask_raster)
+
+# Open a landsat 7 stack with bands 1,2,3, and 4 
+# (note the landsat raster and cfmask raster must be the same size. 
+# If landsat raster was clipped, clip cfmask with the same shape)
+landsat_raster = gdal.Open('/path/to/stacked/image.tif')
+
+# Calculate NDVI (coming soon):
+
+
+``` 
+
 
 # MODIS
 

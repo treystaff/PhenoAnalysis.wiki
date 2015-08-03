@@ -11,9 +11,10 @@ Conveniently, surface reflectance data derived from from Landsat satellites 4-5,
 coming soon..
 
 ## Downloading Landsat Imagery
-Landsat imagery can be downloaded from the USGS's [Earth Explorer](http://earthexplorer.usgs.gov/) web data-portal. New users will need to [register](https://ers.cr.usgs.gov/register/) for a free account before use.
+### Earth Explorer
+Landsat imagery can be downloaded from the USGS's [Earth Explorer](http://earthexplorer.usgs.gov/) web data-portal. Note that a full tutorial of Earth Explorer is available [online](https://lta.cr.usgs.gov/ee_help). The following should serve only as an introduction to acquiring Landsat imagery for comparison to PhenoCam image data. 
 
-Once logged into the system, one first specifies search criteria that will be used to filter datasets to those relevant to the PhenoCam site(s) of interest. 
+New users will need to [register](https://ers.cr.usgs.gov/register/) for a free account before use. Once logged into the system, one first specifies search criteria that will be used to filter datasets to those relevant to the PhenoCam site(s) of interest. 
 
 ![Earth Explorer Search Critera](http://i.imgur.com/pzecJCK.png)
 
@@ -41,9 +42,17 @@ Once one has reached the Results tab, a list of Landsat scenes matching previous
 
 ![EE Results Tab](http://i.imgur.com/UfRdzpR.png)
 
+Each listed result includes options for viewing the image footprint or a browse overlay of the image in the map window, a table of metadata for the scene, and the choice of either adding the scene to one's cart for ordering, or excluding the scene. 
 
+![EE Result example](http://i.imgur.com/zSnPkQg.png)
 
-more coming soon...
+One may wish to use the image browse option to screen images that have full cloud cover over the PhenoCam area of interest, and exclude those results. Those results one wishes to order can either be individually selected by pressing the `Order Scene` button, or the `Show Results Controls` dropdown near the top of the Search Results tab can be expanded to choose the 'Add All results From Current Page to Order.' This option will add all results from the current page that have not been marked for exclusion to one's cart. 
+
+Once all scenes from each data set have been been reviewed, and those one wishes to download have been added to the cart,  click on the "Item Basket" option at the upper right hand of the screen. 
+
+More coming soon!
+
+### Bulk Download tools
 
 ## Using the Surface Reflectance Product
 coming soon...

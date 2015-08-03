@@ -1,6 +1,4 @@
-Working with and analyzing satellite imagery as it relates to PhenoCam imagery. Topics include acquisition of imagery, clipping imagery to PhenoCam field of view, atmospheric considerations(?), and calculation of greenness measures for comparison to PhenoCam greenness. 
-
-Coming soon.
+Working with and analyzing satellite imagery as it relates to PhenoCam imagery. 
 
 # Landsat
 The Landsat program’s long history, freely available moderate resolution imagery, and wide use by the remote sensing community make it an excellent source of satellite imagery with which to compare to PhenoCam observations. 
@@ -8,7 +6,11 @@ The Landsat program’s long history, freely available moderate resolution image
 Conveniently, surface reflectance data derived from from Landsat satellites 4-5, 7, and 8 imagery are now available for download. The Landsat surface reflectance product includes a data quality image in addition to imagery that has been atmospherically corrected. This data quality image allows one to screen individual pixels for clouds, cloud shadows, snow, and water. 
 
 ## Satellite Characteristics
-coming soon..
+Landsat satellites 4-8 cover the period between July 1982 through the present (see [here](http://landsat.usgs.gov/about_mission_history.php) for more information on the Landsat Missions Timeline). Given that the earliest PhenoCam put in operation occurred in 2002, Surface Reflectance data should be available for the entire period of every operational PhenoCam. 
+
+![Landsat Missions Timeline](http://landsat.usgs.gov/images/squares/timeline.jpg)
+
+Nevertheless, there are differences between the Landsat satellites that one must be aware of when using Surface Reflectance data from more than one platform (e.g., one may be interested in obtaining all Landsat 7 and 8 images for a given area). The bands of one satellite may not, for example, exactly match those of another (e.g., Landsat 7 band 1 most closely matches Landsat 8 Band 2). The characteristics of the Landsat satellites can be found [here](http://landsat.usgs.gov/band_designations_landsat_satellites.php).
 
 ## Downloading Landsat Imagery
 ### Earth Explorer

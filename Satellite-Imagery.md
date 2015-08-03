@@ -48,14 +48,49 @@ Each listed result includes options for viewing the image footprint or a browse 
 
 One may wish to use the image browse option to screen images that have full cloud cover over the PhenoCam area of interest, and exclude those results. Those results one wishes to order can either be individually selected by pressing the `Order Scene` button, or the `Show Results Controls` dropdown near the top of the Search Results tab can be expanded to choose the 'Add All results From Current Page to Order.' This option will add all results from the current page that have not been marked for exclusion to one's cart. 
 
-Once all scenes from each data set have been been reviewed, and those one wishes to download have been added to the cart,  click on the "Item Basket" option at the upper right hand of the screen. 
+Once all scenes from each data set have been been reviewed, and those one wishes to download have been added to the cart,  click on the "Item Basket" option at the upper right hand of the screen. An Order page will load, allowing one to review selected items and submit the order. 
 
-More coming soon!
+After an order has been submitted, an email will be sent to the user with confirmation information. Large order requests may take several hours to process. When one's order is ready for download, an email will be sent to the user. 
 
 ### Bulk Download tools
+If one is downloading more than a few images at a time, it may be desirable to use a tool to assist with bulk downloading the images. 
+
+There are two options for bulk downloading 'High Level Science Data Products' such as Landsat Surface Reflectance images:
+
+1) The Firefox Browser's [DownloadThemAll utility](http://landsat.usgs.gov/documents/dta_user_guide.pdf).
+2) The [ESPA Bulk Download Client](http://landsat.usgs.gov/documents/ESPA_Bulk_Downloader_User.pdf)
 
 ## Using the Surface Reflectance Product
-coming soon...
+Each downloaded Landsat Surface Reflectance product is bundled as a zipped archive. A user should extract the contents of this zipped archive to a folder in order to view the available data. 
+
+One may either use a standard archive extraction tool, such as [winzip](http://www.winzip.com/win/en/index.htm) to extract data from an archive, or use the `unpack_landsat()` function currently included in PhenoAnalysis/Python/unpack_landsat.py:
+
+```Python
+from unpack_landsat import unpack_landsat
+
+path_to_archive = '/path/to/archive.tar.gz'
+path_to_output_directory = '/path/to/output/directory/'
+
+# Extract all contents from archive 
+unpack_landsat(path_to_archive, path_to_output_directory)
+
+# Extract only Landsat bands 1,2,3, and 4
+unpack_landsat(path_to_archive, path_to_output_directory, bands=[1,2,3,4])
+
+# Extract only bands 1, 2, 3, 4 and the cfmask band
+unpack_landsat(path_to_archive, path_to_output_directory, bands=[1,2,3,4], clouds=True)
+```
+
+Alternatively, unpack an entire directory of Landsat archives:
+```python
+from unpack_landsat import unpack_dir
+path_to_dir = '/path/to/directory/containing/archives/'
+path_to_outdir = '/path/to/output/directory/'
+
+# Unpack all archives
+unpack_dir(path_to_dir, path_to_outdir)
+```
+
 # MODIS
 
 # DigitalGlobe

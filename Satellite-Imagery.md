@@ -63,7 +63,7 @@ There are two options for bulk downloading 'High Level Science Data Products' su
 ## Using the Surface Reflectance Product
 Each downloaded Landsat Surface Reflectance product is bundled as a zipped archive. A user should extract the contents of this zipped archive to a folder in order to view the available data. 
 
-One may either use a standard archive extraction tool, such as [winzip](http://www.winzip.com/win/en/index.htm) to extract data from an archive, or use the `unpack_landsat()` function currently included in PhenoAnalysis/Python/unpack_landsat.py:
+One may either use a standard archive extraction tool, such as [winzip](http://www.winzip.com/win/en/index.htm) to extract data from an archive, or use the `unpack_landsat()` function currently included in [unpack_landsat.py](https://github.com/treystaff/PhenoAnalysis/blob/master/Python/unpack_landsat.py):
 
 ```Python
 from unpack_landsat import unpack_landsat
@@ -102,7 +102,7 @@ Each Landsat archive contains some or all of the following files, where SCENEID 
 * SCENEID_sr_cloud_shadow_qa.tif: Binary image showing pixels contaminated by cloud shadow.  
 
 ### SCENEID_sr_band#.tif
-As one can see, each band of the Landsat scene is separate from the others. If one wishes to create a composite image for display, this must be done in an image processing environment (ArcGIS, ENVI, ERDAS), or using the  `stack_layers()` included with [unpack_landsat.py](https://github.com/treystaff/PhenoAnalysis/blob/master/Python/unpack_landsat.py):
+As one can see, each band of the Landsat scene is separate from the others. If one wishes to create a composite image for display, this must be using image processing software (ArcGIS, ENVI, ERDAS), or using the  `stack_layers()` function included with [unpack_landsat.py](https://github.com/treystaff/PhenoAnalysis/blob/master/Python/unpack_landsat.py):
 
 ```python
 from unpack_landsat import stack_layers

@@ -145,6 +145,8 @@ One can create masks in most image processing software. Alternatively, a mask ca
 
 ```python
 import gdal
+import numpy as np
+import greenness as grn
 from unpack_landsat import cfmask_to_mask
 
 # Open the cfmask band
@@ -158,12 +160,23 @@ mask = cfmask_to_mask(cfmask_raster)
 # If landsat raster was clipped, clip cfmask with the same shape)
 landsat_raster = gdal.Open('/path/to/stacked/image.tif')
 
-# Calculate NDVI (coming soon):
+# Extract the RGB and IR components from the stacked image:
+# Read the raster as an array 
+landsat_raster = landsat_raster.ReadAsArray()
+# Swap the axes so [rows, cols, bands]
+landsat_raster = np.swapaxes(np.swapaxes(landsat_raster, 0, 2), 0, 1)
+# Separate RGB and IR 
+rgb = landsat_raster[:, :, 0:3]
+ir = landsat_raster[:, :, 3]
 
+# Calculate mean NDVI
+mean_ndvi = grn.mean_ndvi(rgb, ir, roi=mask)
 
+# Calculate mean GCC
+mean_gcc = grn.mean_gcc(rgb, roi=mask)
 ``` 
 
-
+For more about masking and masked arrays, see [Masking an image](https://github.com/treystaff/PhenoAnalysis/wiki/Working-with-PhenoCam-Images#masking-an-image)
 # MODIS
 
 # DigitalGlobe

@@ -91,6 +91,47 @@ path_to_outdir = '/path/to/output/directory/'
 unpack_dir(path_to_dir, path_to_outdir)
 ```
 
+Complete details about the Landsat surface Reflectance products and the files included in each archive can be found [here](http://landsat.usgs.gov/documents/cdr_sr_product_guide.pdf) for Landsat 4-7 and [here](http://landsat.usgs.gov/documents/provisional_l8sr_product_guide.pdf) for Landsat 8.
+
+Each Landsat archive contains some or all of the following files, where SCENEID is replaced by the Landsat scene ID in question:
+* SCENEID.xml: An XML formatted text file containing scene metadata
+* SCENEID_cfmask.tif: A .tif image with each pixel characterized as either Clear, Water, Shadow, Snow, or Cloud. Note that this band is considered to be more accurate than the other cloud bands listed below. More details follow.
+* SCENEID_sr_adjacent_cloud_qa.tf: Binary image showing pixels adjacent to clouds
+* SCENEID_sr_band#.tif: The image of the given band number (#).
+* SCENEID_sr_cloud_qa.tif: Binary image showing pixels covered by clouds
+* SCENEID_sr_cloud_shadow_qa.tif: Binary image showing pixels contaminated by cloud shadow.  
+
+### SCENEID_sr_band#.tif
+As one can see, each band of the Landsat scene is separate from the others. If one wishes to create a composite image for display, this must be done in an image processing environment (ArcGIS, ENVI, ERDAS), or using the  `stack_layers()` included with [unpack_landsat.py](https://github.com/treystaff/PhenoAnalysis/blob/master/Python/unpack_landsat.py):
+
+```python
+from unpack_landsat import stack_layers
+in_dir = '/directory/to/unzipped/landsat/archive/'
+out_path = '/path/to/save/stacked/image.tif'
+
+# Stack layers 2, 3, and 4:
+stack_layers(in_dir, out_path, bands=[2,3,4])
+```
+
+### Clipping Landsat images
+It may be desirable to clip landsat images to the PhenoCam's field of view. Indeed, a single Landsat scene with all bands included can be in excess of 1GB in size. One may clip a raster image to a polygon representing the PhenoCam field of view using image processing software such as ArcGIS, ENVI, or ERDAS. Alternatively, the `clip_raster()` function included with unpack_landsat.py may be used:
+
+```python
+from unpack_landsat import clip_raster
+
+path_to_raster = '/path/to/full/raster.tif'
+path_to_out_ras = '/path/to/save/clipped/raster.tif'
+path_to_shapefile = '/path/to/shapefile.shp'
+
+# Clip the raster to the shapefile
+clip_raster(path_to_raster, path_to_out_ras, path_to_shapefile)
+``` 
+
+Clipping the Landsat raster images can save space and significantly improve processing time.
+
+### SCENEID_cfmask.tif
+Details about the cfmask coming soon...
+
 # MODIS
 
 # DigitalGlobe

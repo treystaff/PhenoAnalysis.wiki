@@ -7,8 +7,10 @@ From the [CLIMOD website](http://www.nrcc.cornell.edu/page_climod.html),
 CLIMOD2 is a new free to use climate data portal, available online: <http://climodtest.nrcc.cornell.edu/>. With weather stations positioned across the United States, it should be possible to acquire local climate data relevant to PhenoCam(s) of interest. 
 
 ## Using the CLIMOD 2 Data Portal
+### Product Selection
 When one first visits the site, one is directed to select a data product. For studies comparing climate data to PhenoCam imagery, the product that will be most useful for the majority of users is probably the 'Daily Data Listing.' This product allows one to obtain weather station data for a user-defined range of dates. Details about the Daily Data Listing product can be found [here](http://climodtest.nrcc.cornell.edu/doc/dailydatalisting.html).
 
+### Options Selection
 After selecting the daily Data Listing product, the 'Options selection' menu will expand. One will here select an output option (HTML table or CSV file), a date range, and which variables one wishes to have reported. A brief explanation of these variables, according to the Daily Data Listing Help, follows:
 
 * Max temp: Maximum recorded temperature
@@ -32,7 +34,19 @@ GDD base x = ((Max Temp + Min Temp) / 2) - x
 
 It may be desirable to calculate a custom GDD depending on the vegetation type of interest in the PhenoCam's field of view. 
 
+### Station/Area Selection
+Once Options selection is complete, one may search for a weather station from which to obtain records. One may either enter a station ID or search for stations by location. If one wishes to search by location, simply type a state and/or city name into the search box and press enter. A list of stations will be populated in the Station dropdown, and a map showing nearby stations will be displayed. One may either select a station from the dropdown list, or click on a station in the map to activate it. 
 
+![CLIMOD 2 Station search](http://i.imgur.com/Gt5zLJm.png)
+
+### Results page
+After a station has been selected, pressing the `Go` button will return a results page. 
+
+![CLIMOD results](http://i.imgur.com/tjs8vJo.png)
+
+It should be noted that entries marked with a 'T' stand for 'Trace amount', which is less than 0.01 inches of precipitation; less than 0.1 inches of snowfall; or less than 1 inch of snow depth. Entries marked 'M' indicate missing data. A fully detailed guide to the meaning of reported results can be found in the General Help and Product info windows, opened by pressing one of the two buttons shown below: 
+
+![climod help](http://i.imgur.com/pklI3B4.png)
 
 #High Plains Regional Climate Center - Web Data Access
 The High Plains Regional Climate Center maintains data on a large number of automated weather stations in Colorado, Iowa, Kansas, Minnesota, Missouri, Montana, North Dakota, Nebraska, South Dakota, and Wyoming. 

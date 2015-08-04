@@ -55,6 +55,8 @@ It should be noted that the NDVI data shown in this plot are not accurate. These
 
 ![example plot](http://i.imgur.com/qZFqTkG.png)
 
+A full resolution version of the above plot can be found [here](http://i.imgur.com/qZFqTkG.png)
+
 #High Plains Regional Climate Center - Web Data Access
 The High Plains Regional Climate Center maintains data on a large number of automated weather stations in Colorado, Iowa, Kansas, Minnesota, Missouri, Montana, North Dakota, Nebraska, South Dakota, and Wyoming. 
 ![http://www.hprcc.unl.edu/awdn/files/AWDN_all.pdf](http://i.imgur.com/BTqVzgu.jpg)

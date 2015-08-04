@@ -24,7 +24,14 @@ After selecting the daily Data Listing product, the 'Options selection' menu wil
 
 One may choose to have the value, [normal](https://www.ncdc.noaa.gov/data-access/land-based-station-data/land-based-datasets/climate-normals), and/or departure from normal reported for each variable. A combination of one or more of these variables may be used in conjunction with PhenoCam imagery to investigate questions that may not be possible with PhenoCam imagery alone. 
 
-(more soon)
+Variables of particular interest to Phenological studies include average temperature, precipitation, and Growing Degree Days. It should be noted that, although the CLIMOD 2 system only has an option for GDD base 50, other baseline values may be chosen and computed by the user obtaining minimum and maximum temperature data:
+
+```
+GDD base x = ((Max Temp + Min Temp) / 2) - x
+```
+
+It may be desirable to calculate a custom GDD depending on the vegetation type of interest in the PhenoCam's field of view. 
+
 
 
 #High Plains Regional Climate Center - Web Data Access

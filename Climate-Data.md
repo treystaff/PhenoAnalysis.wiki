@@ -9,9 +9,22 @@ CLIMOD2 is a new free to use climate data portal, available online: <http://clim
 ## Using the CLIMOD 2 Data Portal
 When one first visits the site, one is directed to select a data product. For studies comparing climate data to PhenoCam imagery, the product that will be most useful for the majority of users is probably the 'Daily Data Listing.' This product allows one to obtain weather station data for a user-defined range of dates. Details about the Daily Data Listing product can be found [here](http://climodtest.nrcc.cornell.edu/doc/dailydatalisting.html).
 
-After selecting the daily Data Listing product, the 'Options selection' menu will expand. One will here select an output option (HTML table or CSV file), a date range, and which variables one wishes to have reported. A brief explanation of these variables follows:
+After selecting the daily Data Listing product, the 'Options selection' menu will expand. One will here select an output option (HTML table or CSV file), a date range, and which variables one wishes to have reported. A brief explanation of these variables, according to the Daily Data Listing Help, follows:
 
-(coming soon)
+* Max temp: Maximum recorded temperature
+* Min temp: Minimum recorded temperature
+* Avg temp: Average temperature
+* Obs temp: Temperature at time of observation
+* Precipitation: Rain and liquid equivalent of snowfall (melted snowfall)
+* Snowfall: Amount of snow that has fallen since last observation
+* Snow depth: The combined total depth of both old and new snow on the ground at time of observation
+* HDD base 65: Heating Degree Days - A form of degree day used to estimate energy requirements for heating. Heating degree days are calculated as how much colder the mean temperature at a location is than 65 degrees F on a given day.
+* CDD base 65: Cooling Degree Days - A form of degree day used to estimate energy requirements for air conditioning or refrigeration. Typically, cooling degree days are calculated as how much warmer the mean temperature at a location is than 65 degrees F on a given day.  
+* GDD base 50: Growing Degree Days - The number of degrees that the average temperature is above a baseline value. Agricultural related interests use growing degree days to determine planting times and monitor phenological development. 
+
+One may choose to have the value, [normal](https://www.ncdc.noaa.gov/data-access/land-based-station-data/land-based-datasets/climate-normals), and/or departure from normal reported for each variable. A combination of one or more of these variables may be used in conjunction with PhenoCam imagery to investigate questions that may not be possible with PhenoCam imagery alone. 
+
+(more soon)
 
 
 #High Plains Regional Climate Center - Web Data Access

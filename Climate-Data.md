@@ -51,11 +51,11 @@ It should be noted that entries marked with a 'T' stand for 'Trace amount', whic
 ### Example
 The figure below compares mean camera GCC (smoothed with the [per90](https://github.com/treystaff/PhenoAnalysis/wiki/Greenness#per90) method using daily imagery between 10 AM and 2 PM) and mean camera NDVI (also smoothed using the same technique) for the [konza](http://phenocam.sr.unh.edu/webcam/sites/konza/) PhenoCam site with climate data obtained from the 'MANHATTAN 6 SSW' weather station through CLIMOD 2. 
 
-It should be noted that the NDVI data shown in this plot are not accurate. These NDVI values were calculated from raw values obtained from the IR view of the PhenoCam, without any corrections as suggested by Petach et al. 2014. Moreover, the Konza site suffers from the fact that the RGB and IR views are taken some 10-20 minutes apart, rather than <30 seconds for most sites. Because of this discrepancy, raw IR values for the times that the RGB images were taken are linearly interpolated. These raw interpolated values are then used to calculate the mean NDVI displayed below. A more robust solution is called for, but this will do for now since this is just for demonstration purposes...
-
 ![example plot](http://i.imgur.com/qZFqTkG.png)
 
 A full resolution version of the above plot can be found [here](http://i.imgur.com/qZFqTkG.png)
+
+It should be noted that the NDVI data shown in this plot are not accurate. These NDVI values were calculated from raw values obtained from the IR view of the PhenoCam, without any corrections as suggested by Petach et al. 2014. Moreover, the Konza site suffers from the fact that the RGB and IR views are taken some 10-20 minutes apart, rather than <30 seconds for most sites. Because of this discrepancy, raw IR values for the times that the RGB images were taken are linearly interpolated. These raw interpolated values are then used to calculate the mean NDVI displayed below. A more robust solution is called for, but this will do for now since this is just for demonstration purposes...
 
 #High Plains Regional Climate Center - Web Data Access
 The High Plains Regional Climate Center maintains data on a large number of automated weather stations in Colorado, Iowa, Kansas, Minnesota, Missouri, Montana, North Dakota, Nebraska, South Dakota, and Wyoming. 

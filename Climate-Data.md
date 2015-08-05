@@ -69,13 +69,19 @@ It should be noted that official help documentation on the use of the HPRCC Web 
 ### Selecting a station
 One should first select a weather station from which to acquire data. Click on the 'Select a Station' link at the top left of the page. A station search and selection page should load, which will allow one to add stations to a list that will be used to search for data later. 
 
-![hrpcc station select](http://i.imgur.com/WS3nIh5.png)
+To search for stations, identify a state and network. In this case, the Automated Data Network may be sufficient, although users may wish to use one or more networks (e.g., the Automated Weather Data Network and the National Weather Service & Cooperative Observer Network)
 
-To add a station to the list, click on the station name and then click `Click Here to Add The Highlighted Station(s) to the Current List.` To search for stations, identify a state and network. In this case, the Automated Data Network may be sufficient, although users may wish to use one or more networks (e.g., the Automated Weather Data Network and the National Weather Service & Cooperative Observer Network)
+![hrpcc station select](http://i.imgur.com/WS3nIh5.png)
 
 If one has no prior knowledge of Automated stations near PhenoCam(s) of interest, static maps showing the location of stations can be found [here](http://www.hprcc.unl.edu/awdn/). An example of one such map for Nebraska is shown below:
 
 ![AWDN Stations - Nebraska](http://i.imgur.com/izRnCXp.png)
+
+Alternatively, a station search web interface is available [here](http://www.hprcc.unl.edu/stations/), which will allow one to interactively search for stations via a web-map interface. 
+
+To add a station to the list, click on the station name and then click `Click Here to Add The Highlighted Station(s) to the Current List.` 
+
+![hrpcc station select 2](http://i.imgur.com/ubt5Xkw.png)
 
 ### Generating a report
 Most users hoping to compare climate data to PhenoCam imagery will find the 'Raw Data Report' to be of most use. Clicking on the 'Raw Data Report' link will direct the user to a 'Data Retrieval' page. Here, one will first choose a station from the Current Station List. 

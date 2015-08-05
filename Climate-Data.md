@@ -73,11 +73,11 @@ To search for stations, identify a state and network. In this case, the Automate
 
 ![hrpcc station select](http://i.imgur.com/WS3nIh5.png)
 
-If one has no prior knowledge of Automated stations near PhenoCam(s) of interest, static maps showing the location of stations can be found [here](http://www.hprcc.unl.edu/awdn/). An example of one such map for Nebraska is shown below:
+If one has no prior knowledge of where Automated Network Stations are located near PhenoCam(s) of interest, static maps showing the location of stations can be found [here](http://www.hprcc.unl.edu/awdn/). An example of one such map for Nebraska is shown below:
 
 ![AWDN Stations - Nebraska](http://i.imgur.com/izRnCXp.png)
 
-Alternatively, a station search web interface is available [here](http://www.hprcc.unl.edu/stations/), which will allow one to interactively search for stations via a web-map interface. 
+Those searching for National weather Service stations can use the web search interface available [here](http://www.hprcc.unl.edu/stations/), which will allow one to interactively search for NWS stations via a web-map interface. 
 
 To add a station to the list, click on the station name and then click `Click Here to Add The Highlighted Station(s) to the Current List.` 
 

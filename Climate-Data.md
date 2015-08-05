@@ -63,4 +63,31 @@ The High Plains Regional Climate Center maintains data on a large number of auto
 
 Such data may be useful for comparison to PhenoCams located within the HPRCC network. New users will have to request an account via email, which can then be used to access the [Web Data Access portal](http://hprcc6.unl.edu/cgi-hpcc/home.cgi). 
 
-More information on how to access and download HPRCC climate data coming soon.
+## Using the HPRCC Web Data Access Portal
+It should be noted that official help documentation on the use of the HPRCC Web Data Access Portal is available on the web site, once one has logged in. Clicking on the 'HELP' link (the last option in the upper left hand list of options) will take you to the help specific to whichever page you are currently on (e.g., clicking 'HELP' while on the 'Select a Station' page will pull up help about that page). 
+
+### Selecting a station
+One should first select a weather station from which to acquire data. Click on the 'Select a Station' link at the top left of the page. A station search and selection page should load, which will allow one to add stations to a list that will be used to search for data later. 
+
+![hrpcc station select](http://i.imgur.com/WS3nIh5.png)
+
+To add a station to the list, click on the station name and then click `Click Here to Add The Highlighted Station(s) to the Current List.` To search for stations, identify a state and network. In this case, the Automated Data Network may be sufficient, although users may wish to use one or more networks (e.g., the Automated Weather Data Network and the National Weather Service & Cooperative Observer Network)
+
+If one has no prior knowledge of Automated stations near PhenoCam(s) of interest, static maps showing the location of stations can be found [here](http://www.hprcc.unl.edu/awdn/). An example of one such map for Nebraska is shown below:
+
+![AWDN Stations - Nebraska](http://i.imgur.com/izRnCXp.png)
+
+### Generating a report
+Most users hoping to compare climate data to PhenoCam imagery will find the 'Raw Data Report' to be of most use. Clicking on the 'Raw Data Report' link will direct the user to a 'Data Retrieval' page. Here, one will first choose a station from the Current Station List. 
+
+Next, a 'Time frame' must be selected. One may either choose 'Begin and End Date', 'Last N Days', or 'Year to Date'. Most users will find the 'Begin to End Date' of most use, as this will allow one to search for data between the dates of PhenoCam operation that one is interested in. Finally, one must select an output Format, the type of units one wishes variables to be reported in, and the sample interval. Once these values are selected, press `Click Here to Select these Options`.
+
+![hrpcc data retrieval](http://i.imgur.com/y4o9Ok9.png)
+
+The page will refresh, presenting new options for selecting the values of the Time frame specified above. If one selected 'Begin to End Date', for example, one would now enter the starting and ending date. When this has been filled out, click `Click Here to Submit Data Request.`
+
+![hrpcc data retrieval2](http://i.imgur.com/aVSaUFt.png)
+
+When the system has fulfilled one's request, the output will be displayed in the format requested by the user.  An example of the 'CSV with text header' format is shown below: 
+
+![hrpcc results](http://i.imgur.com/DtYWNKw.png)

@@ -160,5 +160,8 @@ ndvi = create_ndvi(rgb, ir, saveto = '/path/to/save/ndvi/image.jpg')
 Other measures of greenness may include the Simple Vegetation Index, EVI, VARIgreen,  etc.
 
 # Making Sense of Greenness
-Visually interpreting the greenness signal can provide valuable insight into the dynamics of vegetation within a PhenoCam's field of view. Nevertheless, a visual assessment provides little quantitative information with which to compare to other greenness signals. 
+Visually interpreting the greenness signal can provide valuable insight into the dynamics of vegetation within a PhenoCam's field of view. Nevertheless, a visual assessment provides little quantitative information with which to compare to greenness signals between seasons, or from other PhenoCam sites. Examples of important quantitative phenological information include the dates of spring onset, maximum leaf development, autumn onset, and the length of greenup and greendown. 
 
+There are a number of methods to derive such phenological transition dates from the greenness signal calculated from time series of PhenoCam images, ranging from the simple to complex. Indeed, perhaps the simplest approach is to use a simple thresholding method. [Keenan et al. 2014](http://dash.harvard.edu/bitstream/handle/1/13578514/13-0652%252E1.pdf?sequence=1) used a threshold of 33% of the annual amplitude of the greenness signal to find spring and fall transition dates. Although defining specific threshold values is dependent on camera setup and site characteristics (a different threshold value may be more appropriate for another site), their threshold derived transition dates were shown to be more highly correlated to ground-based observations of phenology than one of the most widely used methods - the sigmoid based approach. 
+
+The sigmoid...

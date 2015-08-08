@@ -157,4 +157,8 @@ ir = misc.imread('/path/to/IR/PhenoCam/image.jpg')
 ndvi = create_ndvi(rgb, ir, saveto = '/path/to/save/ndvi/image.jpg')
 ```
 # Other measures
-Other measures of greenness may include the Simple Vegetation Index, EVI, VARIgreen,  etc. Details coming soon. 
+Other measures of greenness may include the Simple Vegetation Index, EVI, VARIgreen,  etc.
+
+# Making Sense of Greenness
+Visually interpreting the greenness signal can provide valuable insight into the dynamics of vegetation within a PhenoCam's field of view. Nevertheless, a visual assessment provides little quantitative information with which to compare to other greenness signals. 
+

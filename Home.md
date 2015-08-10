@@ -1,3 +1,3 @@
 Welcome to the PhenoAnalysis wiki!
 
-Pages will contain information on how to work with PhenoCam imagery using the PhenoAnalysis tools. 
+Please see the pages listed to the right for more information. Please note that this is still a work in progress. 
